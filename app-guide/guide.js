@@ -69,7 +69,6 @@
   function setup(group) {
     const hero = group.classList.contains('art');
     const links = all(hero ? 'a' : '.steps a', group);
-    const role = group.id === 'staff' ? '직원' : '가족';
     const viewer = hero ? null : find('#view').content.firstElementChild.cloneNode(true);
     let active = 0;
 
@@ -112,7 +111,7 @@
       find('.back', viewer).addEventListener('click', () => change(-1));
       find('.next', viewer).addEventListener('click', () => change(1));
       viewer.addEventListener('keydown', event => changeOnArrows(event, change));
-      select(role === '가족' ? 1 : 0);
+      select(0);
     }
 
     links.forEach((link, index) => {

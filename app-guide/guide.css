@@ -113,6 +113,14 @@ h2 {font-size:clamp(2rem,3.1vw,2.8rem);margin-top:13px}
 .tools button:not(.enlarge) {width:48px}
 .tools .enlarge {padding:0 18px}
 .back svg {transform:rotate(180deg)}
+.setup a {color:var(--forest);font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.extras {padding-block:clamp(58px,6.3vw,96px);border-top:1px solid var(--line)}
+.columns {display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,72px);margin-top:34px}
+.columns h3 {font-size:1.45rem;color:var(--forest)}
+.tasks {list-style:none;padding:0;margin:14px 0 0;border-top:1px solid var(--line)}
+.tasks li {padding:18px 0;border-bottom:1px solid var(--line)}
+.tasks strong {display:block;color:var(--ink);font-size:1.2rem;line-height:1.45;margin-bottom:5px}
+.tasks p {color:var(--steel);font-size:1.055rem;line-height:1.6}
 .faq {display:grid;grid-template-columns:35% 65%}
 details {border-bottom:1px solid var(--line)}
 details:first-child {border-top:1px solid var(--line)}
@@ -121,6 +129,8 @@ summary::-webkit-details-marker {display:none}
 summary:after {content:"+";color:var(--green);font-size:1.55rem;font-weight:400}
 details[open] summary:after {content:"−"}
 details p {padding:0 25px 24px 0}
+details p:not(:last-child) {padding-bottom:10px}
+details b {color:var(--forest)}
 footer .container {padding-block:36px;gap:25px;flex-wrap:wrap;color:var(--forest)}
 footer a:first-child {margin-right:auto;gap:8px}
 footer a:first-child svg {transform:rotate(-45deg)}
@@ -177,6 +187,8 @@ dialog::backdrop {background:var(--veil)}
   .install .copy {order:2;margin:24px auto 0}
   .steps a {padding-right:0}
   .steps {margin-top:18px}
+  .columns {display:block;margin-top:24px}
+  .columns>div+div {margin-top:36px}
   footer .container {justify-content:center;gap:10px 20px}
   footer a:first-child {flex-basis:100%;justify-content:center;margin:0}
 }
@@ -198,7 +210,8 @@ dialog::backdrop {background:var(--veil)}
   .art {margin-top:5px;width:94%}
   .hint {font-size:.91rem}
   .sample {font-size:.98rem;text-align:left}
-  .intro,.steps strong,summary {font-size:1.125rem}
+  .intro,.steps strong,.tasks strong,summary {font-size:1.125rem}
+  .tasks p {font-size:1rem}
   .steps a {gap:10px;font-size:1rem}
   .note {padding:16px}
   .note b {display:block}
@@ -228,7 +241,10 @@ dialog::backdrop {background:var(--veil)}
   .lead {text-align:left}
   .lead .eyebrow {justify-content:start}
   .art {max-width:195px;margin:0 auto}
-  .install,#faq,.walk,.sample,footer .container {padding-block:12px}
+  .install,#faq,.walk,.extras,.sample,footer .container {padding-block:12px}
+  .columns {display:block;margin-top:8px}
+  .columns h3,.tasks strong,.tasks p {font-size:11pt}
+  .tasks li {padding:5px 0;break-inside:avoid}
   .setup {margin:8px 0}
   .setup li,.setup li:first-child {padding-block:8px}
   .note {padding:8px}
